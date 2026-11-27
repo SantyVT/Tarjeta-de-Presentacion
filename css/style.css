@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Redaction+10:ital,wght@0,400;0,700;1,400&family=Redaction+50:ital,wght@0,400;0,700;1,400&family=Science+Gothic:wght@100..900&display=swap');
+
+.tarjeta{
+    text-align: center;
+    color: rgb(222, 202, 86);
+    font-size: 17px;
+    font-family: "Science Gothic", sans-serif;
+    display: flex;
+    gap: 50px;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgb(95, 12, 121);
+    border-radius: 80px 10px;
+    box-shadow: 25px 15px 2px 10px
+        rgba(143, 2, 186, 0.216);
+    transform: translateX(8px);
+}
+
+.col-foto img{
+    width: 250px;
+    border-radius: 80px 10px;
+}
+
+.col-info{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.Tecnologias li {
+    display: flex;
+    gap:10px;
+    list-style: none;
+    padding: 4px 12px;
+    border-radius: 20px;
+    transition: background-color 0.5s ease, transform 0.2s ease, color 0.3s;
+}
+
+.Tecnologias li:hover{
+    background: rgb(222,202,86);
+    color: black;
+    cursor: pointer;
+    transform: translateX(8px); 
+}
+a{
+    font-family: "Science Gothic", sans-serif;
+    color: rgb(222, 202, 86);
+    background: rgb(95, 12, 121);
+    border: rgb(95, 12, 121);
+    display: block;
+    gap: 10px;
+    padding: 2px 5px;
+    border-radius: 15px;
+    transition: background-color 0.5s ease, transform 0.2s ease, color 0.3s;
+    cursor: pointer;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+a:hover{
+    background: rgb(214,195,84);
+    color: black;
+    border-radius: 15px;
+    transform: translateX(8px);
+}
